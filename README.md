@@ -4,7 +4,7 @@ Bilişim Sistemleri Mühendisliği öğrencisiyim. Java öğreniyor, yapay zekâ
 
 - 🎓 Java ve Maven ile VS Code üzerinde projeler geliştiriyorum
 - 🤖 Google Gemini API ile çalışan bir [metin macera oyunu](https://github.com/akcamelek6638-sudo/metin-macera-oyunu) yaptım
-- 🌱 Şu an nesne yönelimli programlama ve Micronaut öğreniyorum
+- 🌱 Şu an nesne yönelimli programlamayı öğreniyorum
 
 **Kullandıklarım:** Java · Maven · VS Code · HTML · Git
 
